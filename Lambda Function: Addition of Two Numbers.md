@@ -25,3 +25,4 @@ print("Sum:", add(a, b))
 <img width="262" height="65" alt="image" src="https://github.com/user-attachments/assets/7a27f553-a940-428c-b75b-42da7b467a1c" />
 
 ## Result
+Thus, the Python program was executed successfully, and the expected output was obtained.
