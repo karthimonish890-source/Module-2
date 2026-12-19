@@ -45,8 +45,7 @@ for i in range(n):
 
 ## Sample Output
 
-<img width="245" height="61" alt="image" src="https://github.com/user-attachments/assets/10bfa486-ebf7-4c77-991b-73da84af576b" />
-
+<img width="266" height="122" alt="image" src="https://github.com/user-attachments/assets/c3594bef-f707-4efd-b83c-133f530cc630" />
 
 ## Result
 Thus, the Python program was executed successfully, and the expected output was obtained.
